@@ -1,0 +1,62 @@
+[33mcommit 63051a8511520b46cc0ad5ab210a23da3e5e407c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Merge: 5348aa7 92ec16a
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 22:28:11 2026 -0500
+
+    F: Merge branch add classic
+
+[33mcommit 92ec16a0479b949939dfe7b74e6b4e25017b8ff3[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 22:26:35 2026 -0500
+
+    pelase work
+
+[33mcommit 5348aa7fdd7d4826f69324b708c3c99efc136d4c[m
+Merge: 9da30dd d3c982b
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 22:25:39 2026 -0500
+
+    Merge branch 'add_classics'
+
+[33mcommit d3c982b51aca20fecd1f0c5354266d6b11c665d3[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 22:24:04 2026 -0500
+
+    Added commit for merge test
+
+[33mcommit 9da30ddbe2056b09f53ea1c2878f9c9f114cadb7[m
+Merge: 3811fb1 c7860b1
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 22:17:44 2026 -0500
+
+    Merge branch 'add_classics'
+
+[33mcommit 3811fb161a02f74dcbbcebf5a69129059cbed2dc[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 22:13:15 2026 -0500
+
+    E: added text to conet file
+
+[33mcommit c7860b15356569cbd1891f4fd157e759e2569671[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Sat Aug 1 14:28:14 2026 -0500
+
+    D: added classics
+
+[33mcommit 692baa9c9a1983a87bdc775a7296ee1b1b4d604c[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Fri Jul 31 23:24:59 2026 -0500
+
+    C: added quotes
+
+[33mcommit 25751c5bc09b8ed19792c86282897714733a9a29[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Fri Jul 31 23:03:03 2026 -0500
+
+    B: Added titles.md file
+
+[33mcommit 79ac9aa6fbe46bab419fa90a142dc65efed5f084[m
+Author: NikoBoi12 <tmroelfs@gmail.com>
+Date:   Fri Jul 31 16:45:16 2026 -0500
+
+    A: add contents.md
